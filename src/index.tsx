@@ -1,5 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+// @ts-ignore CSS imports are handled by the bundler.
 import './index.css';
 import HeadPatElia from './head_pat_elia';
 import reportWebVitals from './reportWebVitals';

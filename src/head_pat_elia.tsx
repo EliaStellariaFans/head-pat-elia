@@ -86,7 +86,7 @@ const HeadPatElia: React.FC = () => {
       </div>
       <div className={styles.creditsSection}>
         <div>
-          {'Created by '}
+          {'Original by '}
           <a
             href={'https://twitter.com/Nick22Nick22'}
             target={'_blank'}
@@ -94,10 +94,29 @@ const HeadPatElia: React.FC = () => {
             Nick22
           </a>
         </div>
+        <div>{'Modified by '}
+          
+          <a href={'https://x.com/alsenior'}
+          target={'_blank'}
+            >
+            alsenior
+            
+            </a>
+            
+            </div>
         <div>
           {'Check out the project on '}
           <a
             href={'https://github.com/EliaStellariaFans/head-pat-elia'}
+            target={'_blank'}
+          >
+            GitHub
+          </a>
+        </div>
+         <div>
+          {'this Fork '}
+          <a
+            href={'https://github.com/alsenior/head-pat-elia'}
             target={'_blank'}
           >
             GitHub
